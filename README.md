@@ -25,7 +25,7 @@ Fact-checking isn't always true vs. false. Sometimes the honest answer is *not e
 |---|---|
 | 🎬 [LLM Sentiment Lab](https://github.com/DikkiKartajaya/SummerProject) | Zero-shot vs. few-shot vs. QLoRA on local Llama models, scored on reliability and calibration, not just accuracy |
 | 🕵️ [Job Posting Detection](https://github.com/DikkiKartajaya/JobPostingDetection) | A Word2Vec + Keras model that flags fake job postings |
-
+| 🎨 [SketchFade](https://github.com/DikkiKartajaya/sketchfade) | An AI drawing coach with step-by-step construction guides and adaptive fading assistance. |
 ## 🧰 Toolbox
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
